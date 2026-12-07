@@ -1,0 +1,9 @@
+pyhighlights==0.13.0
+cinnamon-core==3.1.0
+torch==2.2.2
+lightning==2.6.6
+torchmetrics==1.9.0
+numpy==1.26.4
+pandas==2.2.1
+scikit-learn==1.4.1.post1
+matplotlib==3.8.3

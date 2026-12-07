@@ -1,0 +1,16 @@
+<View>
+  <Labels name="label" toName="text">
+    <Label value="Abuse" background="red"/>
+    <Label value="Derogation" background="darkorange"/>
+    <Label value="Animosity" background="orange"/>
+    <Label value="Threatening language" background="green"/>
+    <Label value="Support for hateful entities" background="blue"/>
+    <Label value="Dehumanization" background="darkblue"/>
+    <Label value="Ethnicity" background="cyan"/>
+    <Label value="Gender" background="purple"/>
+    <Label value="Religion" background="brown"/>
+    <Label value="Sexual Orientation" background="black"/>
+  </Labels>
+
+  <Text name="text" value="$text"/>
+</View>
